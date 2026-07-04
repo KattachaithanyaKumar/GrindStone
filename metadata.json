@@ -1,0 +1,6 @@
+{
+  "name": "Front-End Interview Tracker",
+  "description": "An interactive study tracker and progress dashboard for front-end development interview practice questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
